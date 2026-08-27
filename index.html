@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thibaut Fabacher — Biostatistiques &amp; informatique médicale</title>
+<meta name="description" content="Thibaut Fabacher — Praticien Hospitalier-Universitaire, CNU 4604, Hôpitaux Universitaires de Strasbourg / ICube. Extraction d'information clinique, phénotypage profond, réutilisation des données de santé.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Source+Serif+4:ital,wght@1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="topnav" id="topnav">
+  <a href="#top" class="brand">T.F<span class="brand-dot">·</span>4604</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#profil">Profil</a></li>
+    <li><a href="#recherche">Recherche</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#enseignement">Enseignement</a></li>
+    <li><a href="#soin">Soin</a></li>
+    <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <p class="eyebrow">CNU 46.04 — Biostatistiques, informatique médicale &amp; technologies de communication</p>
+    <h1>Thibaut Fabacher</h1>
+    <p class="hero-role">Praticien Hospitalier-Universitaire · Hôpitaux Universitaires de Strasbourg · Laboratoire ICube (UMR 7357)</p>
+
+    <!-- Signature element: annotated clinical-note style sentence, mirroring the author's own
+         research on medication / entity extraction from French clinical text. -->
+    <div class="note-card" role="img" aria-label="Extrait annoté résumant le profil de Thibaut Fabacher, mis en forme comme une note clinique annotée">
+      <div class="note-card-head">
+        <span class="note-dot"></span><span class="note-dot"></span><span class="note-dot"></span>
+        <span class="note-filename">profil.note — extraction_entités.v1</span>
+      </div>
+      <p class="note-text">
+        Thibaut Fabacher exerce comme <span class="tag tag-role">Praticien Hospitalier-Universitaire<i>RÔLE</i></span>
+        au <span class="tag tag-inst">Service de Santé Publique, HUS<i>INSTITUTION</i></span>
+        depuis <span class="tag tag-date">09/2023<i>DATE</i></span>, où il développe des méthodes
+        d'<span class="tag tag-topic">extraction d'information clinique<i>THÉMATIQUE</i></span>
+        au service du <span class="tag tag-topic">phénotypage profond des patients<i>THÉMATIQUE</i></span>,
+        à partir de <span class="tag tag-dose">textes libres du dossier patient informatisé<i>SOURCE</i></span>.
+      </p>
+    </div>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#recherche">Voir le projet de recherche</a>
+      <a class="btn btn-ghost" href="https://hal.science/search/index/q/*/authIdHal_s/thibaut-fabacher" target="_blank" rel="noopener">Publications sur HAL ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ LEDGER / QUICK STATS ============ -->
+  <section class="ledger" aria-label="Chiffres clés">
+    <div class="ledger-inner">
+      <div class="ledger-item">
+        <span class="ledger-num">34</span>
+        <span class="ledger-label">articles indexés<br>PubMed (377 pts SIGAPS)</span>
+      </div>
+      <div class="ledger-item">
+        <span class="ledger-num">83h</span>
+        <span class="ledger-label">volume moyen d'enseignement<br>éq. ED / an depuis 2015</span>
+      </div>
+      <div class="ledger-item">
+        <span class="ledger-num">7</span>
+        <span class="ledger-label">mémoires de recherche<br>encadrés (master &amp; thèses d'exercice)</span>
+      </div>
+      <div class="ledger-item">
+        <span class="ledger-num">2025</span>
+        <span class="ledger-label">doctorat d'informatique,<br>Université Paris Cité</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROFIL ============ -->
+  <section id="profil" class="section">
+    <div class="section-head">
+      <p class="eyebrow">01 — Profil</p>
+      <h2>Médecin de santé publique, à l'interface du soin et de la donnée</h2>
+    </div>
+    <div class="profil-grid">
+      <div class="profil-text">
+        <p>Praticien Hospitalier-Universitaire depuis septembre 2023 (4<sup>e</sup> échelon), rattaché au
+        <strong>Service de Santé Publique des Hôpitaux Universitaires de Strasbourg</strong> (chef de service&nbsp;: Dr Gabriel Nisand)
+        et à l'équipe <strong>IMAGeS</strong> du laboratoire <strong>ICube</strong> (UMR 7357, Université de Strasbourg / CNRS),
+        thématique RADoSCauBA.</p>
+        <p>Formé à la santé publique (DES, Faculté de Médecine de Strasbourg) et à la biostatistique
+        (M2 Méthodologie et Statistique en Recherche Biomédicale, Paris-Saclay), il a soutenu en juin 2025
+        un doctorat d'informatique à l'École Doctorale 386 (Université Paris Cité) sur l'extraction
+        reproductible d'informations à partir de textes cliniques français, sous la direction
+        d'A.&nbsp;Névéol (LISN/CNRS), A.&nbsp;Coulet (Inria Paris) et E.-A.&nbsp;Sauleau (HUS).</p>
+        <p>Ses activités s'articulent autour d'un même fil conducteur&nbsp;: rendre la science des données
+        et l'intelligence artificielle utiles, robustes et évaluées dans le contexte réel du soin —
+        de l'enseignement aux publics médicaux jusqu'au pilotage de l'Entrepôt de Données de Santé des HUS.</p>
+      </div>
+      <div class="profil-card">
+        <dl class="idcard">
+          <div><dt>Discipline</dt><dd>CNU 46.04 — Biostatistiques, informatique médicale et technologies de communication</dd></div>
+          <div><dt>Établissement</dt><dd>Université de Strasbourg / Hôpitaux Universitaires de Strasbourg</dd></div>
+          <div><dt>Encadrants CNU 46.04 (Strasbourg)</dt><dd>Pr Nicolas Meyer, Pr Erik-André Sauleau</dd></div>
+          <div><dt>Équipe de recherche</dt><dd>ICube UMR 7357 — équipe IMAGeS — RADoSCauBA</dd></div>
+          <div><dt>Réseau</dt><dd>PAISaGE (GCS GGEST, lauréat France 2030)</dd></div>
+          <div><dt>Langues</dt><dd>Français (maternelle), anglais (scientifique), allemand, espagnol</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECHERCHE ============ -->
+  <section id="recherche" class="section section-alt">
+    <div class="section-head">
+      <p class="eyebrow">02 — Recherche</p>
+      <h2>Réutilisation des données de santé, TAL clinique et évaluation de l'IA</h2>
+      <p class="section-lede">Un même programme structuré en quatre axes complémentaires, initié pendant la thèse
+      de doctorat et destiné à se poursuivre dans le cadre du poste de MCU-PH — du texte clinique brut jusqu'à
+      l'évaluation de l'impact réel des outils d'IA sur le soin.</p>
+    </div>
+
+    <div class="axes">
+      <article class="axe-card">
+        <span class="axe-num">Axe 1</span>
+        <h3>Extraction d'information pour la valorisation des données de santé</h3>
+        <p>Phénotypage profond des patients à partir des textes libres du DPI&nbsp;: portabilité d'algorithmes
+        de phénotypage de la polyarthrite rhumatoïde, extraction des entités médicamenteuses et de leurs
+        attributs (dose, fréquence, voie, dates) en français et en anglais, exploration de petits modèles
+        de langue couplés au RAG.</p>
+      </article>
+      <article class="axe-card">
+        <span class="axe-num">Axe 2</span>
+        <h3>Généralisation et adaptation des algorithmes pré-entraînés</h3>
+        <p>Robustesse et portabilité des modèles d'un contexte à l'autre — illustrées notamment par des
+        travaux de classification cellulaire en cytométrie en flux, où l'harmonisation entre appareils
+        s'est révélée nécessaire à la validation externe.</p>
+      </article>
+      <article class="axe-card">
+        <span class="axe-num">Axe 3</span>
+        <h3>Analyses distribuées et apprentissage fédéré</h3>
+        <p>Contourner la centralisation des données multicentriques&nbsp;: statistiques distribuées et
+        apprentissage fédéré sur entrepôts de données hospitaliers, dans la perspective d'un réseau de
+        recherche inter-établissements au sein de PAISaGE.</p>
+      </article>
+      <article class="axe-card">
+        <span class="axe-num">Axe 4</span>
+        <h3>Évaluation de l'impact des systèmes d'IA dans le soin</h3>
+        <p>Efficacité, équité, robustesse et acceptabilité des outils d'aide au diagnostic, à la prescription
+        et au triage — un axe qui s'appuiera sur la Chaire ENACT (Strasbourg, à partir de septembre 2026).</p>
+      </article>
+    </div>
+
+    <div class="tools-strip">
+      <p class="tools-strip-label">Outils développés</p>
+      <div class="tools">
+        <a class="tool" href="https://github.com/DrFabach" target="_blank" rel="noopener">
+          <span class="tool-name">SHiBA</span>
+          <span class="tool-desc">Application R/Shiny (architecture Golem, noyau Stan) pour l'inférence bayésienne sans code</span>
+        </a>
+        <a class="tool" href="https://doi.org/10.1093/bioinformatics/btae681" target="_blank" rel="noopener">
+          <span class="tool-name">medkit</span>
+          <span class="tool-desc">Bibliothèque open-source pour des chaînes de TAL clinique modulaires et reproductibles (avec l'équipe HeKA, Inria Paris)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications" class="section">
+    <div class="section-head">
+      <p class="eyebrow">03 — Publications</p>
+      <h2>Sélection — production en recherche propre</h2>
+      <p class="section-lede">34 articles indexés PubMed au total (377 points SIGAPS 2017–2025), dont 5 en recherche
+      propre. Liste complète, actualisée, sur HAL.</p>
+    </div>
+
+    <ol class="pub-list">
+      <li>
+        <span class="pub-year">2025</span>
+        <div class="pub-body">
+          <p class="pub-title">Efficient extraction of medication information from clinical notes: an evaluation in 2 languages</p>
+          <p class="pub-meta">Fabacher T, Sauleau EA, Arcay E, Faye B, Alter M, Chahard A, et al. — <em>J Am Med Inform Assoc</em>, 2025.</p>
+          <a class="pub-link" href="https://doi.org/10.1093/jamia/ocaf113" target="_blank" rel="noopener">doi.org/10.1093/jamia/ocaf113 ↗</a>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2024</span>
+        <div class="pub-body">
+          <p class="pub-title">Facilitating phenotyping from clinical texts: the medkit library</p>
+          <p class="pub-meta">Neuraz A, Vaillant G, Arias C, Birot O, Huynh K-T, Fabacher T, et al. — <em>Bioinformatics</em>, 2024.</p>
+          <a class="pub-link" href="https://doi.org/10.1093/bioinformatics/btae681" target="_blank" rel="noopener">doi.org/10.1093/bioinformatics/btae681 ↗</a>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2023</span>
+        <div class="pub-body">
+          <p class="pub-title">Evaluating the Portability of Rheumatoid Arthritis Phenotyping Algorithms: A Case Study on French EHRs</p>
+          <p class="pub-meta">Fabacher T, Sauleau EA, Leclerc Du Sablon N, Bergier H, Gottenberg JE, Coulet A, et al. — <em>Stud Health Technol Inform</em>, 2023.</p>
+          <a class="pub-link" href="https://doi.org/10.3233/SHTI230263" target="_blank" rel="noopener">doi.org/10.3233/SHTI230263 ↗</a>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2020</span>
+        <div class="pub-body">
+          <p class="pub-title">Medical biostatistics with GMRC Shiny Stats — learning by doing</p>
+          <p class="pub-meta">Fabacher T, Schaeffer M, Tuzin N, Séverac F, Lefebvre F, Mielcarek M, et al. — <em>Ann Pharm Fr</em>, 2020.</p>
+          <a class="pub-link" href="https://doi.org/10.1016/j.pharma.2020.06.001" target="_blank" rel="noopener">doi.org/10.1016/j.pharma.2020.06.001 ↗</a>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2020</span>
+        <div class="pub-body">
+          <p class="pub-title">Machine learning application for incident prostate adenocarcinomas automatic registration in a French regional cancer registry</p>
+          <p class="pub-meta">Fabacher T, Godet J, Klein D, Velten M, Jegu J. — <em>Int J Med Inform</em>, 2020.</p>
+          <a class="pub-link" href="https://doi.org/10.1016/j.ijmedinf.2020.104139" target="_blank" rel="noopener">doi.org/10.1016/j.ijmedinf.2020.104139 ↗</a>
+        </div>
+      </li>
+    </ol>
+
+    <a class="btn btn-ghost pub-more" href="https://hal.science/search/index/q/*/authIdHal_s/thibaut-fabacher" target="_blank" rel="noopener">
+      Liste complète (34 articles, abstracts, mémoires) sur HAL ↗
+    </a>
+  </section>
+
+  <!-- ============ ENSEIGNEMENT ============ -->
+  <section id="enseignement" class="section section-alt">
+    <div class="section-head">
+      <p class="eyebrow">04 — Enseignement</p>
+      <h2>Rendre la science des données accessible aux publics médicaux</h2>
+      <p class="section-lede">Formation initiale (2<sup>e</sup> et 3<sup>e</sup> cycles, Master) et continue,
+      avec un même objectif&nbsp;: enseigner les méthodes de l'IA en tenant compte des spécificités des
+      données de santé.</p>
+    </div>
+
+    <div class="teach-grid">
+      <div class="teach-chart" aria-label="Volume d'enseignement en heures équivalent ED par année">
+        <p class="teach-chart-title">Volume d'enseignement (éq. ED)</p>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-label">2019–20</span><div class="bar-track"><div class="bar-fill" style="--v:82"></div></div><span class="bar-val">82h</span></div>
+          <div class="bar-row"><span class="bar-label">2020–21</span><div class="bar-track"><div class="bar-fill" style="--v:82"></div></div><span class="bar-val">82h</span></div>
+          <div class="bar-row"><span class="bar-label">2021–22</span><div class="bar-track"><div class="bar-fill" style="--v:82"></div></div><span class="bar-val">82h</span></div>
+          <div class="bar-row"><span class="bar-label">2022–23</span><div class="bar-track"><div class="bar-fill" style="--v:82"></div></div><span class="bar-val">82h</span></div>
+          <div class="bar-row"><span class="bar-label">2023–24</span><div class="bar-track"><div class="bar-fill" style="--v:84"></div></div><span class="bar-val">84h</span></div>
+          <div class="bar-row"><span class="bar-label">2024–25</span><div class="bar-track"><div class="bar-fill" style="--v:84"></div></div><span class="bar-val">84h</span></div>
+          <div class="bar-row"><span class="bar-label">2025–26</span><div class="bar-track"><div class="bar-fill" style="--v:84"></div></div><span class="bar-val">84h</span></div>
+        </div>
+      </div>
+
+      <div class="teach-list">
+        <div class="teach-item">
+          <h3>Master Ingénierie de la santé — parcours Intelligence en données de santé</h3>
+          <p>Responsable de 3 UE depuis 2021&nbsp;: Techniques de la science des données de santé
+          (gestion des données, statistiques, visualisation, apprentissage machine, deep learning, TAL)
+          et Ouverture professionnelle.</p>
+        </div>
+        <div class="teach-item">
+          <h3>DES de Santé Publique</h3>
+          <p>Séances de lecture critique d'articles (2h/mois) et cours thématiques en intelligence
+          artificielle, apprentissage machine, programmation et outils informatiques (1h/mois).</p>
+        </div>
+        <div class="teach-item">
+          <h3>2<sup>e</sup> cycle des études médicales</h3>
+          <p>Module « Preuves, croyances, débat et controverses en médecine » — cours « L'IA remplacera-t-elle
+          les médecins de demain&nbsp;? ».</p>
+        </div>
+        <div class="teach-item">
+          <h3>Projets pédagogiques 2026</h3>
+          <p>Intégration de l'IA dans le DFGSM dès la rentrée 2026 ; formation d'acculturation à l'IA pour
+          les médecins généralistes (CPTS) ; formation intra-hospitalière à l'évaluation critique des
+          outils d'IA pour les équipes des HUS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOIN ============ -->
+  <section id="soin" class="section">
+    <div class="section-head">
+      <p class="eyebrow">05 — Activité en structure de soins</p>
+      <h2>À l'interface du GMRC et du Département d'Information Médicale</h2>
+    </div>
+    <div class="soin-grid">
+      <div class="soin-item">
+        <h3>Entrepôt de Données de Santé</h3>
+        <p>Membre du Comité des études de l'EDS des HUS depuis 2026 — instruction et suivi des projets
+        d'utilisation secondaire des données patients. Représentant du pôle « Réutilisation des données
+        de santé et science des données » à la Maison de la Recherche des HUS.</p>
+      </div>
+      <div class="soin-item">
+        <h3>Extraction d'information du DPI</h3>
+        <p>Responsable de l'extraction d'informations à partir des questionnaires DxCare et des textes
+        libres du DPI. Ciblage de 1&nbsp;125 patients atteints de polyarthrite rhumatoïde avec le service
+        de Rhumatologie (Pr Gottenberg).</p>
+      </div>
+      <div class="soin-item">
+        <h3>Données médico-administratives</h3>
+        <p>Exploitation du PMSI et du SNDS (habilitation SNDS), accompagnement de projets de recherche —
+        vaccination et maladies rhumatismales inflammatoires, épidémiologie de la démence à corps de Lewy.</p>
+      </div>
+      <div class="soin-item">
+        <h3>Évaluation de l'IA dans le soin</h3>
+        <p>Co-pilotage d'un groupe de travail (demande de la CME) pour accompagner les professionnels dans
+        l'utilisation des systèmes d'IA, en lien avec la Chaire ENACT (démarrage septembre 2026).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARCOURS ============ -->
+  <section id="parcours" class="section section-alt">
+    <div class="section-head">
+      <p class="eyebrow">06 — Parcours</p>
+      <h2>Chronologie</h2>
+    </div>
+
+    <ol class="timeline">
+      <li>
+        <span class="tl-date">2025</span>
+        <div class="tl-content">
+          <h3>Doctorat d'informatique</h3>
+          <p>« Extraction d'informations reproductible à partir de textes cliniques français : application
+          aux pathologies chroniques » — ED 386, Université Paris Cité.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2023 →</span>
+        <div class="tl-content">
+          <h3>Praticien Hospitalier-Universitaire</h3>
+          <p>Faculté de Médecine de Strasbourg · ICube / équipe IMAGeS · Service de Santé Publique des HUS.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2020</span>
+        <div class="tl-content">
+          <h3>Master 2 Santé publique</h3>
+          <p>Parcours Données massives en santé, Université Paris Descartes (mention Bien).</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2019 – 2023</span>
+        <div class="tl-content">
+          <h3>Assistant Hospitalier-Universitaire</h3>
+          <p>Mêmes affectations enseignement / recherche / soin qu'aujourd'hui.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2019</span>
+        <div class="tl-content">
+          <h3>Diplôme d'État de Docteur en Médecine</h3>
+          <p>DES de Santé Publique et Médecine Sociale, Faculté de Médecine de Strasbourg.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2017</span>
+        <div class="tl-content">
+          <h3>Master 2 Méthodologie et Statistique en Recherche Biomédicale</h3>
+          <p>Université Paris-Saclay (Pr Falissard).</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-date">2015 – 2019</span>
+        <div class="tl-content">
+          <h3>Interne en Santé Publique et Médecine Sociale</h3>
+          <p>HUS · ARS Grand Est · Registre des Cancers du Bas-Rhin · Observatoire Régional de Santé
+          Alsace · Unité d'Hygiène Hospitalière des HUS.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section">
+    <div class="section-head">
+      <p class="eyebrow">Contact</p>
+      <h2>Échanger</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-block">
+        <p><a href="mailto:thibaut.fabacher@chru-strasbourg.fr">thibaut.fabacher@chru-strasbourg.fr</a></p>
+        <p>Service de Santé Publique, Hôpitaux Universitaires de Strasbourg<br>
+        1 place de l'Hôpital, 67091 Strasbourg</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-link" href="https://hal.science/search/index/q/*/authIdHal_s/thibaut-fabacher" target="_blank" rel="noopener">
+          <span>HAL</span><small>Publications</small>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/t-fabacher/" target="_blank" rel="noopener">
+          <span>LinkedIn</span><small>Parcours</small>
+        </a>
+        <a class="contact-link" href="https://github.com/DrFabach" target="_blank" rel="noopener">
+          <span>GitHub</span><small>Code &amp; outils</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Thibaut Fabacher — CNU 46.04 · ICube UMR 7357 · Hôpitaux Universitaires de Strasbourg</p>
+  <p class="footer-meta">Dossier de candidature MCU-PH, juin 2026.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
